@@ -3,6 +3,7 @@
 install cheese to get webcam working with zoom
 
 **power configurations:**
+
 open systems settings -> powermanagement *Under energy savings make the following change for each tab (On AC, On Battery, On Low Battery) *Scroll Down to Button Events Handling: Set When Laptop Lid Closed to Suspend *Under activity settings scroll down to Button Events Handling: Set When Laptop Lid Closed to Suspend
 With sudo modify /etc/systemd/logind.conf
 un-comment :HandleSuspendKey=suspend,HandleLidSwitch=suspend,HandleLidSwitchDocked=suspend
