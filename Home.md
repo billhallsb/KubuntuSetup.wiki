@@ -27,6 +27,9 @@ write bash script for turning on/off vpn scripts are written and uploaded to git
 install git
 install autokey
 
+**Konsole/Terminal Config**
+Change color scheme to green on black - this allows for file a doc color differentiation
+
 **Vim:**
 
 install pathogen for vim
