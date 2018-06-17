@@ -27,6 +27,13 @@ write bash script for turning on/off vpn scripts are written and uploaded to git
 install git
 install autokey
 
+
+**VPN Setup**
+Create shortcut with icon to launch vpn_connect.sh script
+create a file in sudoers.d to run vpn_connect.sh script without password
+chmod 555 vpn_connect.sh
+chattr +i vpn_connect.sh  -- ensure file cannot be modified by setting the immutable attribute
+
 **Konsole/Terminal Config**
 Change color scheme to green on black - this allows for file a doc color differentiation
 
